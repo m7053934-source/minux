@@ -1,0 +1,4 @@
+requests==2.31.0
+pyTelegramBotAPI==4.15.2
+cloudscraper==1.2.71
+requests-toolbelt==1.0.0
